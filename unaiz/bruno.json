@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "unaiz",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
